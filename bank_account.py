@@ -11,7 +11,7 @@ class BankAccount:
 
     def withdraw(self, amount):
         
-        if amount > 0:
+        if 0 < amount <= self.balance:
             self.balance -= amount
             return True
         return False
